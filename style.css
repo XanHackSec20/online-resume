@@ -91,3 +91,9 @@ ol, ul, p, a{
     color:whitesmoke;
     padding-left: 4px; 
 }
+
+footer{
+    position: fixed;
+    bottom:0px;
+    background-color:#7c7c7c;
+}
