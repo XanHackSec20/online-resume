@@ -1,0 +1,93 @@
+/* BackGround Color & General Rule for Body*/
+
+body{
+    background-color: #071b2b;
+}
+
+#body{
+    position: relative;
+}
+
+ol, ul, p, a{
+    color:whitesmoke;
+    font-size:0.5rem;
+    margin-bottom: 0px;
+}
+
+/*Left Side*/
+
+#left{
+    width: 50%;
+    margin-right: 5px;
+    height: 899.75px;
+}
+
+#left-bottom{
+    background-color: #3a506b;
+    height: 100%;
+    border-radius: 5px;
+}
+
+#education-div h2,ol li{
+    padding-left: 10px; 
+}
+
+ #skill-div h2,ul li{
+    padding-left: 10px;
+ }
+
+ #other-div h2, ul li{
+    padding-left: 10px;
+ }
+#education-div>h2,#skill-div h2, #other-div h2{
+    color:white
+}
+
+#img-div img{
+    width: 50%;
+    border-radius: 50%;
+}
+
+
+
+
+
+/* RIght Side*/
+#right{
+    position:absolute;
+    top:0px;
+    right: 0px;
+    width: 50%;
+    height: 899.75px;
+}
+
+#info h1{ 
+        background-color: #b9e4e8;
+        color: #071b2b;
+        text-shadow: 2px 2px 5px black;
+        border-radius: 16px;
+        padding-left: 4px;
+      }
+
+#info h2,p{
+    color:whitesmoke;
+    padding-left: 4px;
+    margin-top:0px;
+    margin-bottom: 0px;
+}
+
+#level-2 h2,h3{
+    color:whitesmoke;
+    padding-left: 4px;
+    margin-top: 0px;
+}
+
+#img-div{
+    text-align: center;
+}
+
+#achievement-div h2{
+    margin-top:0px;
+    color:whitesmoke;
+    padding-left: 4px; 
+}
