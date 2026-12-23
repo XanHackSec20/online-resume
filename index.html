@@ -1,107 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alexander's Resume</title>
     <style>
-        html{
-            background-color: #071B2B;
-        }
+      html {
+        background-color: #071b2b;
+      }
 
-        h1{
-            background-color: #B9E4E8;
-            color:#071B2B;
-            text-shadow: 2px 2px 5px black;
-        }
-        
+      #upper-div {
+        position: static;
+      }
 
-        h2{
-            background-color: #B9E4E8;
-            color:#071B2B;
-        }
+      h1 {
+        background-color: #b9e4e8;
+        color: #071b2b;
+        text-shadow: 2px 2px 5px black;
+      }
 
-        p{
-            background-color: #3A506B;
-            color:#EEEEEE;
-        }
-        footer p{
-            background-color: #071B2B;
-        }
+      h2 {
+        margin-top: 0px;
+        color: white;
+      }
 
-        ol{
-            background-color: #3A506B;
-            color:#EEEEEE;
-        }
-        ul{
-            background-color: #3A506B;
-            color:#EEEEEE;
-        }
+      p {
+        color: #eeeeee;
+      }
 
-        a{
-            color:#EEEEEE ;
-        }
+      footer p {
+        background-color: #071b2b;
+      }
+
+      ol {
+        color: #eeeeee;
+        margin-bottom: 0px;
+      }
+
+      ol li{
+        margin-bottom: 100px;
+      }
+      ul {
+        color: #eeeeee;
+        margin-bottom: 0px;
+      }
+
+      a {
+        color: #eeeeee;
+      }
+
+      #upper-div {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        margin-right: 15px;
+      }
+
+      #img-div {
+        height: 100%;
+        width: 50%;
+        position: relative;
+        left: 2px;
+        top: 5px;
+      }
+
+      img {
+        border-radius: 50%;
+        position: relative;
+        top: 12.5%;
+        left: 25%;
+      }
+
+      #info {
+        position: absolute;
+        left: 50%;
+        top: 0px;
+        height: 100%;
+        width: 50%;
+      }
+
+      #middle-div{
+        height: 600px;
+      }
+
+      #middle-div,
+      #middle-div2 {
+        width: 100%;
+        position: relative;
+      }
+
+      #education-div{
+        height:100%;
+      }
+      
+
+      #education-div,
+      #skill-div,
+      #other-div {
+        background-color: #3a506b;
+        width: 50%;
+        margin-right: 5px;
+      }
+
+      #workexp-div {
+        height: 100%;
+      }
+
+      #workexp-div,
+      #achievement-div {
+        position: absolute;
+        left: 50%;
+        top: 0px;
+        width: 50%;
+        margin-left: 5px;
+      }
+
+      #workexp-div h2,
+      #achievement-div h2 {
+        margin-top: 0px;
+      }
+
+      #level-2{
+        height: 100%;
+      }
     </style>
-</head>
-<body>
-    <h1>P. Alexander S. Cole</h1>
-    <img src="./assets/images/WhatsApp Image 2026-12-07 at 07.00.59.jpeg" width="200"/>
-    <h2>Summary</h2>
-    <p>
-       I am a Computer Science student with a strong foundation in programming, logical reasoning, and mathematics.
-       I possess a diverse technical skill set and hands-on experience developing projects ranging from fundamental applications to advanced cybersecurity solutions.
-       I am passionate about solving complex problems through technology,
-       continuously expanding my technical knowledge, and applying my skills to real-world challenges.
-    </p>
-    <hr>
-    <h2>Education</h2>
-    <ol>
-        <li>Secondary School Diploma (College of West Africa, 2024)</li>
-        <li>Introduction to Python & Ethical Hacking BootCamp(Udemy,2025)</li>
-        <li>Bachelor of Arts in Infromation Techology(Notre Dame University, Liberia, Pending...)</li>
-    </ol>
-    <hr>
-    <h2>Work Experience</h2>
-    <p>No Work Experience at the Moment</p>
-    <hr>
-    <h2>Skills</h2>
-    <ul>
-        <li>Programming:
+  </head>
+
+  <body>
+    <div id="upper-div">
+      <div id="img-div">
+        <img
+          src="./assets/images/homeworkdirartifactsextracted_portrait.jpg"
+          width="50%"
+          height="75%"
+        />
+      </div>
+      <div id="info">
+        <h1>P. Alexander S. Cole</h1>
+
+        <h2>Profile Summary</h2>
+        <p>
+          I am a Computer Science student with a strong foundation in
+          programming, logical reasoning, and mathematics. I possess a diverse
+          technical skill set and hands-on experience developing projects
+          ranging from fundamental applications to advanced cybersecurity
+          solutions. I am passionate about solving complex problems through
+          technology, continuously expanding my technical knowledge, and
+          applying my skills to real-world challenges.
+        </p>
+      </div>
+    </div>
+
+    <div id="middle-div">
+      <div id="education-div">
+        <h2>Education</h2>
+        <ol>
+          <li>Secondary School Diploma (College of West Africa, 2024)</li>
+          <li>Introduction to Python & Ethical Hacking BootCamp(Udemy,2025)</li>
+          <li>
+            Bachelor of Arts in Infromation Techology(Notre Dame University,
+            Liberia, Pending...)
+          </li>
+        </ol>
+      </div>
+
+      <div id="workexp-div">
+        <div id="level-2">
+          <h2>Experience</h2>
+          <h3 style="color: white">PERSONAL PROJECTS</h3>
+
+          <p>Cybersecurity Tools Development (Personal Projects)</p>
+
+          <ul>
+            <li>
+              <h4>ARP Spoofer</h4>
+
+              <p>
+                Developed a Python-based security tool to study ARP protocol
+                weaknesses and simulate network attacks in controlled
+                environments
+              </p>
+              .
+            </li>
+            <li>
+              <h4>DNS Spoofer</h4>
+              <p>
+                Created a DNS security research tool to explore vulnerabilities
+                in domain name resolution systems. OSINT Toolkit
+              </p>
+            </li>
+
+            <li>
+              <h4>OSINT Toolkit</h4>
+              <p>
+                Built reconnaissance utilities for collecting and analyzing
+                publicly available information during cybersecurity research.
+              </p>
+            </li>
+
+            <li>
+              <h4>Base Converter Tool</h4>
+
+              <p>
+                Developed a programming utility for converting values between
+                different numerical systems.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="middle-div2">
+      <div id="skill-div">
+        <h2>Skills</h2>
+        <ul>
+          <li>
+            Programming:
             <ul>
-                <li>Python (Excellent)</li>
-                <li>C# (Good)</li>
-                <li>HTML(Very Good)</li>
-                <li>CSS(Good)</li>
+              <li>Python (Excellent)</li>
+              <li>C# (Good)</li>
+              <li>HTML(Very Good)</li>
+              <li>CSS(Good)</li>
             </ul>
-        </li>
-        <li>Mathematics:
+          </li>
+          <li>
+            Mathematics:
             <ul>
-                <li>Linear Algebra (Very Good)</li>
-                <li>Differential Calculus(Very Good)</li>
-                <li>Integral Calculus(Very Good)</li>
-                <li>Geometry(Good)</li>
+              <li>Linear Algebra (Very Good)</li>
+              <li>Differential Calculus(Very Good)</li>
+              <li>Integral Calculus(Very Good)</li>
+              <li>Geometry(Good)</li>
             </ul>
-        </li>
-        <li>Arts</li>
-    </ul>
-    <hr>
-    <h2>Achievements</h2>
-    <ul>
-        <li>Papa Fox Award for Excellent</li>
-        <li>Certificate of High Honor(College of West Africa)</li>
-        <li>Certificate of Participation (Next Move Best Move Emerging Leader Cohort_4)</li>
-        <li>Certificate of Participation(Liberia Internet Technical Community Workshop & Follow-Up Program 2026)</li>
-        <li>Best Mathematics Student(District#7 Inter-School Quizzing Tournament) etc.</li>
-    </ul>
-    <hr>
-    <h2>Others</h2>
-    <ul>
-        <li><a href="./public/hobbies.html">Hobbies</a></li>
-        <li><a href="./public/contact.html">Contact Me</a></li>
-    </ul>
-    
-    <footer>
-        <p>&copy P.Alexander S. Cole. All Rights Reserved.</p>
+          </li>
+          <li>Arts</li>
+        </ul>
+      </div>
+
+      <div id="achievement-div">
+        <h2>Achievements</h2>
+        <ul>
+          <li>Papa Fox Award for Excellent</li>
+          <li>Certificate of High Honor(College of West Africa)</li>
+          <li>
+            Certificate of Participation (Next Move Best Move Emerging Leader
+            Cohort_4)
+          </li>
+          <li>
+            Certificate of Participation(Liberia Internet Technical Community
+            Workshop & Follow-Up Program 2026)
+          </li>
+          <li>
+            Best Mathematics Student(District#7 Inter-School Quizzing
+            Tournament) etc.
+          </li>
+        </ul>
+      </div>
+      <div id="other-div">
+        <h2>Others</h2>
+        <ul>
+          <li><a href="./public/hobbies.html">Hobbies</a></li>
+          <li><a href="./public/contact.html">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <footer style="width: 100%; text-align: center">
+      <p style="background-color: transparent">
+        &copy P.Alexander S. Cole. All Rights Deserved.
+      </p>
     </footer>
-<body>
+  </body>
 </html>
