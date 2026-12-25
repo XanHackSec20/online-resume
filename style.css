@@ -106,7 +106,7 @@ ul li {
   color: #071b2b;
   text-shadow: 2px 2px 5px black;
   border-radius: 16px;
-  padding-left: 4px;
+  padding-left: 10px;
 }
 
 #info h2,
@@ -120,14 +120,14 @@ p {
 #level-2 h2,
 h3 {
   color: whitesmoke;
-  padding-left: 4px;
+  padding-left: 10px;
   margin-top: 0px;
 }
 
 #achievement-div h2 {
   margin-top: 0px;
   color: whitesmoke;
-  padding-left: 4px;
+  padding-left: 10px;
 }
 
 /*phone*/
