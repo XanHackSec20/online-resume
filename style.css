@@ -143,8 +143,7 @@ TODO: Change the background color for each device
   body {
     position: static;
     width: 100%;
-    margin-top:0px;
-    margin-bottom:0px;
+    margin:0px;
   }
 
   hr {
